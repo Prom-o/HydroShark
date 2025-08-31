@@ -1,3 +1,6 @@
 [submodule "document"]
 	path = document
 	url = https://github.com/Prom-o/HydroShark_Document.git
+[submodule "meetup"]
+	path = meetup
+	url = https://github.com/YoonSuhyeok/meetup.git
