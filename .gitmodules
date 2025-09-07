@@ -4,3 +4,6 @@
 [submodule "meetup"]
 	path = meetup
 	url = https://github.com/YoonSuhyeok/meetup.git
+[submodule "meetup-api"]
+	path = meetup-api
+	url = https://github.com/Prom-o/HydroShark_API.git
